@@ -1,3 +1,4 @@
+
 # Influencia de las IAs en el aprendizaje humano
 La **influencia de las inteligencias artificiales (IA) en el aprendizaje humano** es cada vez más **evidente y transformadora**. Estas tecnologías ofrecen nuevas formas de:
 
@@ -16,3 +17,5 @@ A través de _sistemas de recomendación, tutores virtuales o plataformas intera
 + Posible _dependencia excesiva_ de la tecnología.
 + Reducción del ~~pensamiento crítico~~ si se usa solo como respuesta automática.
 + Debates éticos sobre privacidad y el rol del docente.
+
+![imagen de un hamster llorando](https://preview.redd.it/my-friend-keeps-sending-these-hamsters-as-reaction-images-v0-p95a726z385f1.jpg?width=640&crop=smart&auto=webp&s=ed44a1d821a3864464ddbb4ceeb8967f3e237458)
