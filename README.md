@@ -11,3 +11,8 @@ A través de _sistemas de recomendación, tutores virtuales o plataformas intera
 + Resolución de dudas inmediatas.
 + Acceso a información actualizada.
 + Herramientas para docentes que permiten evaluar progresos y detectar dificultades.	
+
+## :warning: Retos y riesgos:
++ Posible _dependencia excesiva_ de la tecnología.
++ Reducción del ~~pensamiento crítico~~ si se usa solo como respuesta automática.
++ Debates éticos sobre privacidad y el rol del docente.
