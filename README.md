@@ -18,4 +18,6 @@ A través de _sistemas de recomendación, tutores virtuales o plataformas intera
 + Reducción del ~~pensamiento crítico~~ si se usa solo como respuesta automática.
 + Debates éticos sobre privacidad y el rol del docente.
 
+Pagina de la informacion [UNESCO](https://www.sciencedirect.com/science/article/pii/S1136103423000114?utm_source=chatgpt.com).
+
 ![imagen de un hamster llorando](https://preview.redd.it/my-friend-keeps-sending-these-hamsters-as-reaction-images-v0-p95a726z385f1.jpg?width=640&crop=smart&auto=webp&s=ed44a1d821a3864464ddbb4ceeb8967f3e237458)
