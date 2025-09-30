@@ -6,3 +6,8 @@ La **influencia de las inteligencias artificiales (IA) en el aprendizaje humano*
 + **Personalizar** la enseñanza.
 
 A través de _sistemas de recomendación, tutores virtuales o plataformas interactivas_, la IA puede adaptarse al **ritmo y estilo** de cada estudiante, fomentando un aprendizaje más **flexible y autónomo**.
+
+## :dizzy: Beneficios principales:
++ Resolución de dudas inmediatas.
++ Acceso a información actualizada.
++ Herramientas para docentes que permiten evaluar progresos y detectar dificultades.	
