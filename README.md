@@ -4,3 +4,5 @@ La **influencia de las inteligencias artificiales (IA) en el aprendizaje humano*
 + **Acceder** al conocimiento.
 + **Organizar** la información.
 + **Personalizar** la enseñanza.
+
+A través de _sistemas de recomendación, tutores virtuales o plataformas interactivas_, la IA puede adaptarse al **ritmo y estilo** de cada estudiante, fomentando un aprendizaje más **flexible y autónomo**.
